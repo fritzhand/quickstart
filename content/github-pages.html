@@ -110,7 +110,12 @@
 </details>
 <details class="fix">
   <summary>It still shows the old version</summary>
-  <p>Wait for the green check in the <span class="ui">Actions</span> tab. Then open the address in a private or incognito window, which skips the copy your browser saved. Still old? Your change may not be on <code>main</code>; see <a href="main-branch.html">The main branch</a>.</p>
+  <ol>
+    <li>In <span class="ui">Actions</span>, open the latest successful <span class="ui">pages build and deployment</span> run. Check that the commit on the run includes your change.</li>
+    <li>Copy the public address from <span class="ui">Settings</span> → <span class="ui">Pages</span> → <span class="ui">Visit site</span>. Open it in a private window, go to the page you edited, and look for a heading or sentence you changed.</li>
+    <li>If the change still doesn't appear, ask your agent whether the updated file was pushed under the folder Pages publishes from on <code>main</code>. For a generated site, ask it to rebuild the published files too. See <a href="main-branch.html">The main branch</a>.</li>
+  </ol>
+  <p>Checking from a shared computer or phone? <a href="https://cloudbrowser.tv/browser-sandbox">Browser Sandbox</a> gives you a separate Chrome session. Use the public Pages address and check the same changed text there.</p>
 </details>
 
 <details class="more">
